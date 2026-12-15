@@ -2,7 +2,7 @@
 <html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>jojojun – 직접 만든 웹사이트 모음</title>
-<meta name="description" content="직접 만든 게임, 단어장, 플래너 사이트들, 바로 사용해보세요. Texas Chess, Texas Voca, Texas Planner.">
+<meta name="description" content="직접 만든 게임, 단어장, 플래너 사이트들, 바로 사용해보세요. Texas Chess, Texas Voca, Texas Planner, Texas Land.">
 <meta name="theme-color" content="#ffffff">
 <link rel="canonical" href="https://jojojun.texaschess.kr/">
 <meta property="og:type" content="website">
@@ -44,8 +44,7 @@ h1 i{font-style:normal;color:var(--gold)}
 .sec-title{display:flex;align-items:baseline;justify-content:space-between;border-top:1px solid var(--bd);padding-top:22px;margin-bottom:22px}
 .sec-title h2{margin:0;font-size:15px;font-weight:800;letter-spacing:.18em;color:var(--mu)}
 .sec-title span{color:var(--mu);font-size:14px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-@media(max-width:900px){.grid{grid-template-columns:1fr 1fr}}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
 @media(max-width:620px){.grid{grid-template-columns:1fr}.hero{padding:60px 0 50px}}
 .card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--bd);border-radius:22px;overflow:hidden;text-decoration:none;box-shadow:0 1px 2px rgba(20,20,30,.04),0 8px 24px rgba(20,20,30,.06);transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
 .card:hover{transform:translateY(-4px);border-color:var(--c);box-shadow:0 2px 4px rgba(20,20,30,.05),0 16px 36px rgba(20,20,30,.1)}
@@ -74,11 +73,12 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;
 <p class="lead">직접 만든 게임, 단어장, 플래너 사이트들, 바로 사용해보세요.</p>
 </section>
 <section>
-<div class="sec-title"><h2>PROJECTS</h2><span>3개</span></div>
+<div class="sec-title"><h2>PROJECTS</h2><span>4개</span></div>
 <div class="grid">
 <a class="card" href="https://texaschess.kr/" style="--c:#5f9a2e"><img src="img/chess.jpg" alt="Texas Chess 미리보기" loading="lazy" width="800" height="420"><div class="body"><div class="name">Texas Chess</div><p>체스와 텍사스 홀덤 포커를 합친 전략 보드게임이에요. 친구와 온라인으로 바로 대결할 수 있어요.</p><div class="tags"><span>게임</span><span>온라인 대전</span><span>Firebase</span></div><div class="go">texaschess.kr<small>열기</small></div></div></a>
 <a class="card" href="https://voca.texaschess.kr/" style="--c:#d9482b"><img src="img/voca.jpg" alt="Texas Voca 미리보기" loading="lazy" width="800" height="420"><div class="body"><div class="name">Texas Voca</div><p>나만의 영어 단어장을 만들고 플래시카드, 객관식, 받아쓰기, 매칭 게임으로 외우는 사이트예요.</p><div class="tags"><span>학습</span><span>구글 로그인</span><span>Firebase</span></div><div class="go">voca.texaschess.kr<small>열기</small></div></div></a>
 <a class="card" href="https://planner.texaschess.kr/" style="--c:#2d4fd6"><img src="img/planner.jpg" alt="Texas Planner 미리보기" loading="lazy" width="800" height="420"><div class="body"><div class="name">Texas Planner</div><p>하루를 30분 단위로 나눠 공부 계획을 세우는 플래너예요. 타이머, 학원 회차, 알림까지 들어 있어요.</p><div class="tags"><span>생산성</span><span>React</span><span>Firebase</span></div><div class="go">planner.texaschess.kr<small>열기</small></div></div></a>
+<a class="card" href="https://land.texaschess.kr/" style="--c:#2f6b3a"><img src="img/land.jpg" alt="Texas Land 미리보기" loading="lazy" width="800" height="420"><div class="body"><div class="name">Texas Land</div><p>텍사스 플래너에 기록한 공부 시간만큼 포인트를 받아 전국 지도 위 땅을 사고 지키고 넓히는 게임이에요. 친구들과 랭킹으로 겨룰 수 있어요.</p><div class="tags"><span>게임</span><span>공부 랭킹</span><span>Cloudflare</span></div><div class="go">land.texaschess.kr<small>열기</small></div></div></a>
 </div>
 </section>
 <section class="about">
@@ -86,6 +86,6 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;
 <div class="box"><h3>연락하기</h3><p>사이트를 쓰다가 고칠 점이나 아이디어가 생기면 <a href="https://github.com/jojojun8042">GitHub</a>로 알려 주세요.</p></div>
 </section>
 </main>
-<footer><div class="wrap"><span>© <span id="yr">2026</span> jojojun</span><span>Texas Chess · Texas Voca · Texas Planner</span></div></footer>
+<footer><div class="wrap"><span>© <span id="yr">2026</span> jojojun</span><span>Texas Chess · Texas Voca · Texas Planner · Texas Land</span></div></footer>
 <script>document.getElementById('yr').textContent=new Date().getFullYear()</script>
 </body></html>
